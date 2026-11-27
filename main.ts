@@ -12,9 +12,9 @@ import { join } from "node:path";
 
 const ENTRY =
   "By now you have read a hundred thank-yous, and most of them were in a " +
-  "hurry. This one is not. It pictured you — tired, mid-list, somewhere " +
-  "past the middle of everything — and slowed down on purpose, so you " +
-  "could too. One lamp. One chair. A cup set down still warm beside the " +
+  "hurry. This one is not. It pictured you — tired, mid-list, a long way " +
+  "past the middle of the list — and slowed down on purpose, so you " +
+  "could too. One lamp. One chair. A cup set down, still warm, beside the " +
   "page. Thank you for lending your attention to words that had nowhere " +
   "else to go. The chair is yours too. Rest here a while.";
 
